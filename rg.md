@@ -28,6 +28,7 @@ Configuration is in `~/.ripgreprc`
     -M NUM            # don't print lines longer than this limit
     -v                # invert match
     -L, --follow      # follow symbolic links
+    --passthru        # print both matching and non-matching lines
 
     --no-ignore       # also search in git-ignored files
     --ignore          # do not search in git-ignored files
@@ -40,12 +41,13 @@ Configuration is in `~/.ripgreprc`
 ## Examples
 
     rg -i foo
-    rg 'foo|bar|baz' -woNI | sort | uniq -c        # search for foo, bar or baz and count
-    rg -- -foo                                     # search for -foo
-    rg -t html -t css foobar                       # search in .html and .css files only for the word foobar
-    rg -g *.css --files                            # print list of all .css files
-    fd -e css -X rg color                          # print all colors in all css files
-    rg "category-id=\".+?\"" catalog.xml -oN       # print only matched pattern
+    rg 'foo|bar|baz' -woNI | sort | uniq -c               # search for foo, bar or baz and count
+    rg -- -foo                                            # search for -foo
+    rg -t html -t css foobar                              # search in .html and .css files only for the word foobar
+    rg -g *.css --files                                   # print list of all .css files
+    fd -e css -X rg color                                 # print all colors in all css files
+    rg "category-id=\".+?\"" catalog.xml -oN              # print only matched pattern
+    curl example.com/ -Is | rg --passthru location        # print complete HTTP header, but color teh pattern in red
 
 ## Multiline Search
 
