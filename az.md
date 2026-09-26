@@ -1,6 +1,6 @@
 # az(1)
 
-Login to __private account__ via device code in browser:
+Login to _private account_ via device code in browser:
 
     az login --use-device-code
 
