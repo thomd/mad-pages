@@ -1,6 +1,6 @@
 # uv(1)
 
-## Quick Tryouts
+## Quick Tryout of some Python Code
 
     uv venv                                 # no need to `source .venv/bin/activate`
     uv pip install PACKAGE
