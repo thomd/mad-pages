@@ -31,3 +31,8 @@
     uv tool install PACKAGE                 # globally install executable PACKAGE into `~/.local/bin`
     uv tool dir                             # where is it installed to?
     uv tool list                            # list installed packages
+
+    uv run --with ipython ipython           # run IPython without installing it globally or adding it to a project
+    uv run --with ipython --with requests --with pandas ipython
+
+
