@@ -7,6 +7,8 @@
     -p                                          # search within the entire pathname, not just the filename
     -s                                          # force case-sensitivity (default: ignore case unless an uppercase letter is in the pattern)
 
+    -d 1                                        # force searching 1 level deep
+
     -E PATTERN                                  # exclude
     -H, --hidden                                # search also in hidden files
     -I, -no-ignore                              # search also in ignored files
